@@ -39,5 +39,8 @@ Will use a base-64 encoded image to create the icon for the form.  More details 
 
 **Examples**  
 ===  
-      `$TestForm = New-Form -formObject $TestForm -escapeToClose -PSIcon  
-will create a new form that will have the PowerShell icon on the form and will allow pressing escape to close the form.
+      $TestForm = New-Form -formObject $TestForm -escapeToClose -PSIcon  
+will create a new form, "$TestForm", that will have the PowerShell icon on the form and will allow pressing escape to close the form.  
+
+      $TestForm = New-Form -formObject $TestForm -escapeToClose -iconFile "C:\images\icon.ico" -minimize -maximize  
+will create a new form, "$TestForm", that will use the file icon.ico to generate the form icon and will include the minimise and maximise buttons
