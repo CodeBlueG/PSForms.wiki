@@ -1,4 +1,4 @@
-[cmdlets]
+[[cmdlets|cmdlets]]  
 [examples]
 
 **CmdLets**  
