@@ -1,5 +1,5 @@
-[[cmdlets|cmdlets]]  
-[examples]
+[cmdlets](https://github.com/CodeBlueG/PSForms/wiki/Creating-a-new-form#cmdlets)  
+[examples](https://github.com/CodeBlueG/PSForms/wiki/Creating-a-new-form#examples)  
 
 **CmdLets**  
 ===
